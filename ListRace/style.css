@@ -1,0 +1,143 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+#div_top{
+    width: 100vw;
+    height: 12vh;
+}
+#div_main{
+    background-color: #FF545A; 
+    background-blend-mode: multiply;
+    background-image: url(assets/building.jpg);
+    background-repeat: no-repeat;
+    background-size: cover; 
+    width: 1700px;
+    height: 600px;
+    margin: 30px;
+}
+#div_top_left{
+    float: left;
+    width: 20%;
+    margin-left: 8%;
+    margin-top: 7px;
+}
+#div_top_right{
+    float: right;
+    width: 62%;
+    margin-left: 20px;
+    margin-top: 10px;
+}
+.td_design{
+    padding-right: 50px;
+    opacity: 1;
+}
+.all_icons{
+    width: 240px;
+    height: 240px;
+}
+.all_titles{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    padding: 18px;
+    color: #FF545A;
+}
+.all_titles_1{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    padding: 18px;
+    color: #87929A;
+}
+.div_left_text{
+    margin: 7% 0 0 16%;
+}
+.text_1{
+    color: rgba(0,0,0,0.6));
+    font-size: 25px;
+    padding-top: 18px;
+    font-family: Arial, Helvetica, sans-serif; 
+}
+.race{
+    color: #FF545A;
+}
+.text_2{
+    text-align: center;
+    color: white;
+    font-size: 50px;
+    font-weight: bold;
+}
+.text_3{
+    text-align: center;
+    color: white;
+    font-size: 25px;
+}
+#inp{
+    margin: 0 auto;
+    padding: 20px;
+    width: 70%; 
+}
+#p_1{
+    margin: auto;
+    width: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+    vertical-align: middle;
+}
+#p_2{
+    
+    margin: auto;
+    width: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+    vertical-align: middle;
+}
+#p_3{
+    margin: auto;
+    width: 50%;
+    padding: 20px;
+    border: none;
+    vertical-align: middle;
+}
+#inp_1{
+    margin: 0 auto;
+    border-spacing:0;
+    border-collapse: collapse;
+}
+.td_design_1{
+    background-image: url(assets/White.png);
+    background-size: cover;  
+    text-align: center;
+    padding: 70px;
+    box-sizing: border-box;
+    width: 280px;
+    height: 280px;
+    margin: 200px;
+}
+.restaurant, .destination, .hotels, .healthcare, .automation{
+    margin-top: 10px;;
+}
+.td_text {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.td_text_1 {
+    font-size: 14px;
+    color: #87929A;
+}
+.input-container, .input-container-2 {
+    position: relative;
+}
+.input-container img, .input-container-2 img {
+    position: absolute;
+    top: 50%;
+    right: 10px; 
+    transform: translateY(-50%);
+    pointer-events: none; 
+    width: 15px;
+    height: 15px;
+}
+.input-container input, .input-container-2 input {
+    padding-right: 40px; 
+    box-sizing: border-box;
+}
